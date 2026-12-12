@@ -1,0 +1,1 @@
+savedcmd_hello_word.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1 --force-group-allocation  -T /usr/lib/modules/7.3.6-arch1-2/build/scripts/module.lds -o hello_word.ko hello_word.o hello_word.mod.o .module-common.o
